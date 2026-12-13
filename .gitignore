@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Contest-supplied data (HackerRank) — not redistributed
+dataset/
+
+# Generated submission artifacts
+output.csv
+*.zip
+submission-stage/
+agent-trace/
+log.txt
+
+.DS_Store
